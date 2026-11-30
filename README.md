@@ -1,5 +1,7 @@
 # Commons
 
+[**Grants community bulletin: November 30, 2026**](community/grants/2026-11-30/index.html) collects four photographed public notices from Grants MainStreet and NMSU Grants. [Structured notice data](community/grants/2026-11-30/notices.json) records dates, source hashes and transcription caveats. Original photographs pending upload; unsigned and not announced on-chain.
+
 [**Web3 Without a New Token**](reading/commentary/2026-11-29-web3-without-a-new-token.html) (29 November 2026) contrasts Factom and Accumulate's dedicated protocol economy with Chisel's use of existing infrastructure, reviews migration-adjusted token depreciation, distinguishes marginal cash cost from labor and infrastructure cost, and proposes a practical comparison of data and identity guarantees. Unsigned standalone commentary; not a rebuilt CID portal edition.
 
 [**When the Collateral Is Your Own Story**](reading/commentary/2026-11-29-wlfi-circular-collateral.html) (29 November 2026) examines WLFI's self-issued collateral, USD1 redemption and Dolomite lender liquidity. Includes a [machine-readable Ethereum audit seed manifest](docs/2026-11-29-wlfi-circular-collateral.json), named-source attributions, reported transaction hashes and a read-only reconstruction plan. Raw receipts not independently retrieved; unsigned standalone commentary.
