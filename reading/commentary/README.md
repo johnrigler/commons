@@ -1,5 +1,7 @@
 # Who controls the objection?
 
+[**When the Collateral Is Your Own Story**](2026-11-29-wlfi-circular-collateral.html) (29 November 2026) examines WLFI's self-issued collateral, USD1 redemption and Dolomite lender liquidity. Includes a [machine-readable Ethereum audit seed manifest](../../docs/2026-11-29-wlfi-circular-collateral.json), named-source attributions, reported transaction hashes and a read-only reconstruction plan. Raw receipts not independently retrieved; unsigned standalone commentary.
+
 [**Beyond the Rainbow: The Price of Bitcoin and the Value of Web3**](2026-11-29-beyond-the-rainbow.html) (29 November 2026) examines flattening growth, retrospective price-model revisions, diminishing halving returns, the mining security budget and the difference between monetary/data utility and speculative valuation. Includes a flat-price test and a proposed cross-chain measurement program. Unsigned standalone commentary; not a rebuilt CID portal edition.
 
 ## 27 November 2026: Ledger format field notes
