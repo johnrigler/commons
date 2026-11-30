@@ -1,5 +1,7 @@
 # Who controls the objection?
 
+[**Web3 Without a New Token**](2026-11-29-web3-without-a-new-token.html) (29 November 2026) contrasts Factom and Accumulate's dedicated protocol economy with Chisel's use of existing infrastructure, reviews migration-adjusted token depreciation, distinguishes marginal cash cost from labor and infrastructure cost, and proposes a practical comparison of data and identity guarantees. Unsigned standalone commentary; not a rebuilt CID portal edition.
+
 [**When the Collateral Is Your Own Story**](2026-11-29-wlfi-circular-collateral.html) (29 November 2026) examines WLFI's self-issued collateral, USD1 redemption and Dolomite lender liquidity. Includes a [machine-readable Ethereum audit seed manifest](../../docs/2026-11-29-wlfi-circular-collateral.json), named-source attributions, reported transaction hashes and a read-only reconstruction plan. Raw receipts not independently retrieved; unsigned standalone commentary.
 
 [**Beyond the Rainbow: The Price of Bitcoin and the Value of Web3**](2026-11-29-beyond-the-rainbow.html) (29 November 2026) examines flattening growth, retrospective price-model revisions, diminishing halving returns, the mining security budget and the difference between monetary/data utility and speculative valuation. Includes a flat-price test and a proposed cross-chain measurement program. Unsigned standalone commentary; not a rebuilt CID portal edition.
