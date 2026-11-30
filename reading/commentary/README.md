@@ -1,5 +1,7 @@
 # Who controls the objection?
 
+[**Beyond the Rainbow: The Price of Bitcoin and the Value of Web3**](2026-11-29-beyond-the-rainbow.html) (29 November 2026) examines flattening growth, retrospective price-model revisions, diminishing halving returns, the mining security budget and the difference between monetary/data utility and speculative valuation. Includes a flat-price test and a proposed cross-chain measurement program. Unsigned standalone commentary; not a rebuilt CID portal edition.
+
 ## 27 November 2026: Ledger format field notes
 
 [Read the media and presentation guide](../formats/ledger-media.html). Separate Commons entries explain BSV_SECTION_1 section feeds, JSON presentation metadata and Bitcom B file authoring. Each keeps its source and review limits visible.
