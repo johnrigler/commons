@@ -1,0 +1,161 @@
+{
+  "schema": "commons.community-notices.v1",
+  "captured_date": "2026-11-30",
+  "location": {
+    "city": "Grants",
+    "state": "New Mexico",
+    "country": "US"
+  },
+  "provenance": {
+    "type": "photographed public flyers",
+    "status": "independent transcription; not an official organizer feed",
+    "photos": "Original JPEGs not yet uploaded; SHA-256 values identify the supplied files. Dates and event details are not independently verified.",
+    "signature": null
+  },
+  "notices": [
+    {
+      "id": "mainstreet-committee",
+      "title": "Join a committee",
+      "issuer": "Grants MainStreet",
+      "type": "volunteer-opportunity",
+      "committees": [
+        "Design",
+        "Promotion",
+        "Economic Vitality",
+        "Organization"
+      ],
+      "application": {
+        "url": "https://form.jotform.com/262095782018158",
+        "alternative": "GMS office"
+      },
+      "website": "https://GrantsMainStreetProject.com",
+      "source": {
+        "file": "photos/mainstreet-committee.jpg",
+        "sha256": "6cf556ad5cf273f06fb80a2a6921c5bd9cdc2cfb70ee7a89057b122308bb9698"
+      }
+    },
+    {
+      "id": "holiday-light-parade",
+      "title": "Holiday Light Parade",
+      "issuer": "Grants MainStreet",
+      "type": "event",
+      "start": "2026-12-12T18:00:00-07:00",
+      "registration_deadline": "2026-12-07",
+      "registration_fee": {
+        "amount": 25,
+        "currency": "USD"
+      },
+      "theme": "Christmas Cruising on Route 66",
+      "voting": "People's Choice",
+      "prizes_usd": [
+        150,
+        100,
+        50
+      ],
+      "sponsor": "WM",
+      "website": "https://GrantsMainStreetProject.com",
+      "notes": "Year inferred from capture date and printed Saturday December 12. QR code not decoded; parade route and meeting point not specified.",
+      "source": {
+        "file": "photos/holiday-light-parade.jpg",
+        "sha256": "4352378fcaa7cca89e0514771ecb2de8ede96069f9e0ed31e8632cd1f3c776bd"
+      }
+    },
+    {
+      "id": "nmsu-new-student-orientation",
+      "title": "New Student Orientation",
+      "issuer": "NMSU Grants Student Services",
+      "type": "event",
+      "start": "2027-01-13T10:00:00-07:00",
+      "end": "2027-01-13T12:00:00-07:00",
+      "venue": "Lucy Bell Hall",
+      "address": "1500 N. Third Street, Grants, NM 87020",
+      "required_for": [
+        "Incoming freshmen",
+        "Transfer students"
+      ],
+      "activities": [
+        "Campus speakers",
+        "Lunch provided",
+        "Networking opportunities"
+      ],
+      "contact": {
+        "phone": "505-287-6678",
+        "email": "ssgrants@nmsu.edu"
+      },
+      "source": {
+        "file": "photos/nmsu-new-student-orientation.jpg",
+        "sha256": "950f2927e753f6e919311789f30c46973b45fcc874f5581d567bbd1676bf6763"
+      }
+    },
+    {
+      "id": "nmsu-spring-registration",
+      "title": "Spring 2027 registration",
+      "issuer": "NMSU Grants",
+      "type": "registration-schedule",
+      "dates": [
+        {
+          "date": "2026-11-12",
+          "printed_weekday": "Thursday",
+          "groups": "Crimson Scholars (Seniors and Juniors), Students with Disabilities, Veteran Students, NMSU Global Campus (all levels)"
+        },
+        {
+          "date": "2026-11-13",
+          "printed_weekday": "Friday",
+          "groups": "Crimson Scholars (Sophomores and Freshmen)"
+        },
+        {
+          "date": "2026-11-16",
+          "printed_weekday": "Monday",
+          "groups": "Seniors (90+ credits completed)"
+        },
+        {
+          "date": "2026-11-17",
+          "printed_weekday": "Monday",
+          "actual_weekday": "Tuesday",
+          "groups": "Juniors (60–89 credits completed)"
+        },
+        {
+          "date": "2026-11-18",
+          "printed_weekday": "Monday",
+          "actual_weekday": "Wednesday",
+          "groups": "Sophomores (28–59 credits completed)"
+        },
+        {
+          "date": "2026-11-19",
+          "printed_weekday": "Monday",
+          "actual_weekday": "Thursday",
+          "groups": "Freshman (1–27 credits completed)"
+        },
+        {
+          "date": "2026-11-20",
+          "printed_weekday": "Monday",
+          "actual_weekday": "Friday",
+          "groups": "Continuing, Dual Credit, ECHS, Non-Degree, Readmitted Students (last attended before Fall 2026)"
+        },
+        {
+          "date": "2026-12-04",
+          "printed_weekday": "Friday",
+          "groups": "New Students (Undergraduate and Graduate)"
+        },
+        {
+          "date": "2027-01-20",
+          "printed_weekday": "Wednesday",
+          "groups": "Senior Citizen (Must be 65+)"
+        }
+      ],
+      "contact": {
+        "phone": "505-287-6678"
+      },
+      "notes": "The flyer labels November 17–20 as Monday; the dates correspond to Tuesday–Friday. Confirm registration dates with the college. November and December dates interpreted as 2026.",
+      "source": {
+        "file": "photos/nmsu-spring-registration.jpg",
+        "sha256": "10687973d411537340c1c30eb3366ca4326d6ca8d56fda8a39d3df0954d99931"
+      }
+    }
+  ],
+  "publication": {
+    "ledger": null,
+    "transaction_id": null,
+    "ipfs_cid": null
+  }
+}
