@@ -1,0 +1,120 @@
+{
+  "schema": "commons.audit-seeds.v1",
+  "subject": "WLFI / USD1 / Dolomite",
+  "as_of": "2026-11-29",
+  "chain_id": 1,
+  "mode": "read-only",
+  "status": "source-attributed audit seeds; raw transactions and receipts not independently retrieved",
+  "sources": {
+    "block": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+    "april": "https://www.coindesk.com/markets/2026/04/09/trump-s-world-liberty-financial-borrows-usd75-million-against-its-own-token-trapping-depositors-on-dolomite",
+    "bitquery": "https://www.bitquery.io/investigations/usd1-dolomite-pool-stuck-lenders",
+    "white": "https://www.citationneeded.news/world-liberty-dolomite-loan/",
+    "reserve": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf",
+    "reuters": "https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/",
+    "sun": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
+    "team": "https://www.reuters.com/business/trump-crypto-venture-offers-guaranteed-direct-access-5-million-2026-03-13/",
+    "core": "https://docs.dolomite.io/smart-contract-addresses/core-immutable",
+    "markets": "https://docs.dolomite.io/markets",
+    "faq": "https://docs.worldlibertyfinancial.com/resources/faq",
+    "occ": "https://www.theblock.co/news/regulation/2026-08-14-occ-grants-conditional-approval-trump-world-liberty-national-trust-bank-411906"
+  },
+  "addresses": [
+    {
+      "label": "DolomiteMargin",
+      "address": "0x003ca23fd5f0ca87d01f6ec6cd14a8ae60c2b97d",
+      "attribution": "Protocol documentation",
+      "verification": "source_only"
+    },
+    {
+      "label": "WLFI",
+      "address": "0xda5e1988097297dcdc1f90d4dfe7909e847cbef6",
+      "attribution": "Market 13",
+      "verification": "source_only"
+    },
+    {
+      "label": "USD1",
+      "address": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+      "attribution": "Market 1",
+      "verification": "source_only"
+    },
+    {
+      "label": "USDC",
+      "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "attribution": "Market 2",
+      "verification": "source_only"
+    },
+    {
+      "label": "World Liberty borrowing Safe",
+      "address": "0x44a681dd2ae212e6b8ed676b793ea802c7655fad",
+      "attribution": "Bitquery attribution; partial address corroborated by April CoinDesk",
+      "verification": "source_only"
+    },
+    {
+      "label": "World Liberty main Safe",
+      "address": "0x5be9a4959308a0d0c7bc0870e319314d8d957dbb",
+      "attribution": "Bitquery attribution",
+      "verification": "source_only"
+    },
+    {
+      "label": "AI Financial-backed loan",
+      "address": "0xdc388af5d78f49a4bfe5cd9af4e4a25105c00d4e",
+      "attribution": "Bitquery inferred from filing and flows",
+      "verification": "source_only"
+    },
+    {
+      "label": "BTC-backed loan",
+      "address": "0x310766f4cd537eea2ee789c595b004ae70500c1f",
+      "attribution": "Bitquery attribution",
+      "verification": "source_only"
+    },
+    {
+      "label": "Possible Gate lender 1",
+      "address": "0x37e1bf9ab62e523f358dafaca86151519f0a2f8d",
+      "attribution": "Unconfirmed third-party label",
+      "verification": "source_only"
+    },
+    {
+      "label": "Possible Gate lender 2",
+      "address": "0xe39ba3f5bcbf0ef7ed31a07e799b8d2010c885cf",
+      "attribution": "Unconfirmed third-party label",
+      "verification": "source_only"
+    },
+    {
+      "label": "Reported Jump redemption wallet",
+      "address": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+      "attribution": "Bitquery attribution",
+      "verification": "source_only"
+    }
+  ],
+  "transactions": [
+    {
+      "reported_date": "November 27",
+      "reported_action": "ETH sale leg, 5,000 ETH reported",
+      "hash": "0xc76d486701083cf28ba28c824dd336905db6d302a542a647481ee248d702a9d9",
+      "source": "https://www.citationneeded.news/world-liberty-dolomite-loan/",
+      "verification": "pending_receipt_and_logs"
+    },
+    {
+      "reported_date": "November 27",
+      "reported_action": "USDC repayment, approximately $10.66m",
+      "hash": "0x9989bbce969b7ec5efa23544c402f94d545e694339c7e48c1a029cc86b9afe25",
+      "source": "https://www.citationneeded.news/world-liberty-dolomite-loan/",
+      "verification": "pending_receipt_and_logs"
+    },
+    {
+      "reported_date": "November 27",
+      "reported_action": "WLFI collateral movement, 990m tokens",
+      "hash": "0xcb3cbb1bb2dd447193f78ac0888b4f19df55dcf4f4e8e2ad5618e55f82465a54",
+      "source": "https://www.citationneeded.news/world-liberty-dolomite-loan/",
+      "verification": "pending_receipt_and_logs"
+    },
+    {
+      "reported_date": "November 28",
+      "reported_action": "USD1 repayment and WLFI collateral addition",
+      "hash": "0x0d04b0cb5c0b98603ade02daeeca88bc5b8cae97e2178a13d56b2c163453f482",
+      "source": "https://www.citationneeded.news/world-liberty-dolomite-loan/",
+      "verification": "pending_receipt_and_logs"
+    }
+  ]
+}
