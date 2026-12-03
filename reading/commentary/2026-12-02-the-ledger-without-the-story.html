@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Ledger Without the Story | Commons</title>
+<meta name="description" content="ALP, Satoshi codes and the social layer of
+decentralized agreements: private meaning, public memory and disclosure.">
+<style>
+body{margin:0;background:#f4f5f6;color:#18232c;
+font:17px/1.68 system-ui,sans-serif}
+main{max-width:850px;margin:32px auto;padding:clamp(20px,5vw,58px);
+background:white;border:1px solid #d9dfe3}
+a,code{overflow-wrap:anywhere}a{color:#24546a}
+h1,h2{font-family:Georgia,serif;line-height:1.2}
+h1{font-size:clamp(2rem,5vw,3rem)}
+h2{margin-top:2rem;border-top:1px solid #d9dfe3;padding-top:1rem}
+nav,footer,.meta{font-size:.85rem}
+blockquote,pre{background:#f4f5f6;padding:1rem;
+border-left:3px solid #24546a;white-space:pre-wrap;overflow-wrap:anywhere}
+@media print{body{background:white;font-size:11pt}
+main{margin:0;padding:0;border:0;max-width:none}
+nav{display:none}h2{break-after:avoid}}
+</style>
+</head>
+<body><main>
+<nav><a href="../../index.html">Commons</a> /
+<a href="https://github.com/johnrigler/commons/tree/main/reading/commentary">
+Commentary</a></nav>
+<article>
+<header>
+<p class="meta">Commons · Web3 and society · Proposed use case</p>
+<h1>The Ledger Without the Story</h1>
+<p>ALP, private agreements, public memory and the reversal of trust.</p>
+<p class="meta">2 December 2026 · Version 1 · Unsigned, AI-assisted
+commentary based on discussion with John Rigler</p>
+</header>
+
+<h2>1. Above the technology</h2>
+<p>The most consequential applications of Web3 may not be new financial
+instruments or new software platforms. They may be new ways for people
+to establish relationships, remember obligations and reconstruct events
+without depending entirely on an intermediary.</p>
+
+<p>Consider two people who have an informal agreement. They trust each
+other and want to keep its contents private. Nevertheless, each has an
+interest in preserving an independent historical record of their
+interactions in case the relationship changes. The question is whether
+public memory and private meaning can coexist.</p>
+
+<h2>2. From Lisp to the small ALP function</h2>
+<p>Lisp makes it natural to treat program expressions as data. Rigler's
+ALP conventions approach a related idea through a shell environment:
+a function can be a small, named unit of information, even when it
+performs no computational work. It can contain a declaration, a
+description, an obligation or an assertion about an event.</p>
+
+<pre>agreement.delivery ()
+{
+    : "Delivery of the materials has been authorized."
+}</pre>
+
+<p>This is an illustrative inert shell function, not an executed contract.
+Its significance is its independence. Enlarging it into an application
+or combining it with unrelated functions can remove the granularity
+that makes it useful as a referenceable unit. JSON and YAML can also
+express small statements; ALP adds a named, inspectable shell-function
+namespace. This is a difference in convention and use, not a claim
+that structured data formats cannot support similar arrangements.</p>
+
+<p>A Satoshi code, in Rigler's proposed vocabulary, can refer to such a
+function through a deliberately collision-prone fingerprint. It does
+not reproduce the function or uniquely establish its contents.</p>
+
+<h2>3. A transaction between two people</h2>
+<p>Alice sends Bob a transaction carrying the Satoshi code associated
+with a statement they understand. In this hypothetical use case,
+the transaction links the sending and receiving addresses, the code
+and a position in the ledger's history. Bob need not send a separate
+transaction merely for that link to exist.</p>
+
+<p>On a UTXO ledger, input and output relationships must be interpreted
+carefully: multiple inputs, change outputs, custodial wallets and other
+transaction structures complicate attribution. The transaction alone
+does not prove the civil identities of Alice and Bob, receipt of the
+private statement, or Bob's assent to its terms.</p>
+
+<p>The publishing wallet need not be Chisel if it can express the
+relevant transaction convention. Chisel can be an interpretation and
+publication tool without becoming the authority that determines the
+relationship's meaning.</p>
+
+<h2>4. Conditional transparency and the reversal of trust</h2>
+<p>Initially, both participants may prefer confidentiality. The public
+can observe the ledger record without necessarily understanding the
+agreement or knowing the people behind the addresses. As the parties
+interact over time, further transactions may correspond to obligations,
+permissions, deliveries, amendments or other events.</p>
+
+<p>If trust deteriorates, the incentives can reverse. A participant
+who once preferred secrecy may later need to explain the history to
+a mediator, attorney, court or other appropriate reviewer. The ledger
+already contains records that neither participant can ordinarily
+rewrite unilaterally. Privately retained statements and correspondence
+can help explain those records.</p>
+
+<p>The analogy is a dead man's switch whose trigger is a human decision
+rather than a timer or death. Nothing is automatically released.
+Disclosure is not a technical enforcement action; it is a social and
+institutional decision about evidence that already exists.</p>
+
+<blockquote>The ledger preserves a trace of an interaction. The people
+retain its meaning.</blockquote>
+
+<h2>5. Ambiguity and evidence</h2>
+<p>Ordinary cryptographic commitments seek strong resistance to collisions.
+Here, ambiguity is an intentional property of the short code. A code
+alone may fit many possible statements. This prevents it from serving
+as a unique document commitment, and does not guarantee privacy:
+predictable statements and transaction metadata can still reveal
+information.</p>
+
+<p>When the original statements are available, the chronology and
+independently preserved context may make one interpretation more
+credible than another. A coherent collection might corroborate an
+account, but it cannot by itself establish that the interpretation
+was original. Alternative statements can be constructed after the
+fact. Repetition of weak fingerprints does not automatically create
+strong proof, especially if the same party supplies all the context.</p>
+
+<p>For consequential agreements, contemporaneous original documents,
+authenticated communications and independently verifiable evidence
+remain important. Where exact document identity is necessary, a
+strong cryptographic commitment serves a different purpose from a
+collision-prone code. Ledger inclusion is not a ruling on truth,
+consent, enforceability or admissibility.</p>
+
+<h2>6. The social limits</h2>
+<p>This model is not inherently protective. A participant might use the
+prospect of disclosure to threaten the other. A public revelation can
+expose uninvolved people, and a record of an unlawful arrangement does
+not make it lawful. A person facing abuse should not have to depend on
+mutual secrecy for safety, and a historical record is not a substitute
+for protection or professional assistance.</p>
+
+<p>The legitimate use case is voluntary documentation of relationships
+and selective disclosure for accountability. It is not a proposal
+for blackmail, concealing unlawful conduct or automatically publishing
+private information. A disclosure to an appropriate reviewer need
+not mean broadcasting private details to the entire public.</p>
+
+<h2>7. Vertical integration: from consensus to human institutions</h2>
+<pre>Human relationships, trust and accountability
+    Interpretation, mediation and legal institutions
+    Informal agreements and privately retained context
+    ALP functions and symbolic references
+    Chisel or another compatible publication tool
+    Existing public ledgers and consensus</pre>
+
+<p>The lower layers provide technical capabilities. The upper layers
+supply the purpose for which those capabilities are used. A blockchain
+does not need to interpret an agreement or decide whether a person has
+honored it. Humans and institutions can do that, informed by records
+that are not exclusively controlled by either party or one platform.</p>
+
+<p>This is the distinction between a smart contract that enforces
+machine-defined rules and an agreement that people interpret in a
+changing social context. The latter leaves room for judgment,
+negotiation and disagreement. Commons is concerned with that higher
+layer: how portable evidence and independent records might alter the
+cost and distribution of accountability.</p>
+
+<p>The proposal remains a hypothesis. It has not been validated in a
+court, subjected to a privacy or cryptographic security audit, or
+implemented as a complete agreement-management protocol. Its value
+would have to be evaluated against ordinary signed records, private
+correspondence and existing dispute-resolution practices.</p>
+
+<h2>Related reading</h2>
+<p><a href="2026-11-26-the-public-ledger-as-a-playground.html">
+The public ledger as a playground</a>;
+<a href="2026-11-29-web3-without-a-new-token.html">
+Web3 Without a New Token</a>;
+<a href="../../entry/shared-accountability.html">
+Shared records, collective accountability</a>.</p>
+<p class="meta">Conceptual commentary, not legal advice or a technical
+specification. Unsigned; not pinned or announced on-chain.</p>
+</article>
+<footer><a href="../../index.html">Return to Commons</a></footer>
+</main></body></html>
