@@ -1,5 +1,12 @@
 # Commons
 
+[**The Right to Be Rediscovered**](reading/commentary/2026-12-05-the-right-to-be-rediscovered.html)
+(5 December 2026) considers permanence rather than novelty as a measure of
+innovation, academic incentives, AI-assisted knowledge recovery, paid
+custodians and independent Chisel archives. Proposes a practical recovery
+and reproduction experiment. Unsigned standalone commentary; not a rebuilt
+CID portal edition.
+
 [**The Ledger Without the Story**](reading/commentary/2026-12-02-the-ledger-without-the-story.html)
 (2 December 2026) explores ALP and collision-prone Satoshi codes as a
 possible means of preserving public traces of private agreements.
