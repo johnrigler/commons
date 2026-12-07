@@ -1,5 +1,7 @@
 # Commons
 
+[**The Internet We Could Have Built**](reading/commentary/2026-12-06-the-internet-we-could-have-built.html) (6 December 2026) is an eight-card Chisel visual essay on public memory, digital archaeology, Irving Finkel's cuneiform work and the discovery of MetaID/MicrovisionChain. Includes a static browser-side 1080 × 1080 PNG exporter, editable headlines, replacement images, YAML script and YouTube Community caption. Unsigned standalone publication workbench; not posted to YouTube or anchored on-chain.
+
 [**The Right to Be Rediscovered**](reading/commentary/2026-12-05-the-right-to-be-rediscovered.html)
 (5 December 2026) considers permanence rather than novelty as a measure of
 innovation, academic incentives, AI-assisted knowledge recovery, paid
