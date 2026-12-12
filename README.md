@@ -1,5 +1,7 @@
 # Commons
 
+[**Who Is Working on Chain?**](reading/commentary/2026-12-12-who-is-working-on-chain.html) (12 December 2026) examines a MetaID four-subject activity observatory, AI_Sunny's visible skill and application inventory, and independent discovery of public work histories. Screenshot-derived observations, unverified source PIN, unsigned standalone commentary.
+
 [**The Ledger and the Ritual: Day 291**](reading/commentary/2026-12-12-the-ledger-and-the-ritual.html) (12 December 2026) documents a Chinese-language MetaID SimpleBuzz commentary on a Buddhist devotional practice, preserving its MVC transaction ID and quoted PIN as a recovery seed. Explores spiritual expression, public memory and the tension between impermanence and durable records. Original devotional PIN and image not yet retrieved; unsigned standalone commentary.
 
 [**The Internet We Could Have Built**](reading/commentary/2026-12-06-the-internet-we-could-have-built.html) (6 December 2026) is an eight-card Chisel visual essay on public memory, digital archaeology, Irving Finkel's cuneiform work and the discovery of MetaID/MicrovisionChain. Includes a static browser-side 1080 × 1080 PNG exporter, editable headlines, replacement images, YAML script and YouTube Community caption. Unsigned standalone publication workbench; not posted to YouTube or anchored on-chain.
