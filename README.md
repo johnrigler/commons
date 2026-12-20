@@ -1,5 +1,7 @@
 # Commons
 
+[**Ninth and its neighbors**](community/grants/ninth/index.html) (20 December 2026) is the Commons home for the Grants community proposals in Dark Star. The original reading paths remain in Dark Star. Unsigned; no payment or publication of reader activity.
+
 [**Who Is Working on Chain?**](reading/commentary/2026-12-12-who-is-working-on-chain.html) (12 December 2026) examines a MetaID four-subject activity observatory, AI_Sunny's visible skill and application inventory, and independent discovery of public work histories. Screenshot-derived observations, unverified source PIN, unsigned standalone commentary.
 
 [**The Ledger and the Ritual: Day 291**](reading/commentary/2026-12-12-the-ledger-and-the-ritual.html) (12 December 2026) documents a Chinese-language MetaID SimpleBuzz commentary on a Buddhist devotional practice, preserving its MVC transaction ID and quoted PIN as a recovery seed. Explores spiritual expression, public memory and the tension between impermanence and durable records. Original devotional PIN and image not yet retrieved; unsigned standalone commentary.
