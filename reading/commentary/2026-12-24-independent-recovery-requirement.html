@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Independent Recovery Requirement | Commons</title>
+<meta name="description" content="A vendor-neutral durability test for Web3 records, proofs, and worlds.">
+<style>
+body{margin:0;background:#f4f5f6;color:#18232c;font:17px/1.68 system-ui,sans-serif}
+main{max-width:850px;margin:32px auto;padding:clamp(20px,5vw,58px);background:white;border:1px solid #d9dfe3}
+a,code{overflow-wrap:anywhere}a{color:#24546a}h1,h2{font-family:Georgia,serif;line-height:1.2}
+h1{font-size:clamp(2rem,5vw,3rem)}h2{margin-top:2rem;border-top:1px solid #d9dfe3;padding-top:1rem}
+nav,footer,.meta{font-size:.85rem}.principle{background:#f4f5f6;padding:1rem;border-left:3px solid #24546a}
+@media print{body{background:white;font-size:11pt}main{margin:0;padding:0;border:0;max-width:none}nav{display:none}h2{break-after:avoid}}
+</style>
+</head>
+<body><main>
+<nav><a href="../../index.html">Commons</a> / <a href="https://github.com/johnrigler/commons/tree/main/reading/commentary">Commentary</a></nav>
+<article>
+<header>
+<p class="meta">Commons · Web3 and society · Policy proposal</p>
+<h1>The Independent Recovery Requirement</h1>
+<p>What remains of a Web3 product when the company that sold it disappears?</p>
+<p class="meta">24 December 2026 · Version 1 · Author identity: <code>LcudkPQzLuuqsnzHSmJ7iLREaHStvPKRVb</code> · Unsigned, AI-assisted commentary based on discussion.</p>
+</header>
+
+<h2>1. The website is not the product</h2>
+<p>Imagine a service that sells a permanent, blockchain-backed record of a creative work. Its public website might still exist after the application behind it stops working. The customer may have paid for a proof, but can no longer sign in, download a certificate, or ask the application to verify a file. The transaction itself may still be on a ledger.</p>
+<p>Can the customer find that record without the company? Can another person write software that reads the record and checks the proof? If the answer is no, the permanence promised by the ledger has not yet become permanence for the customer.</p>
+<p>The same issue arises with a ledger that stores an identifier derived from a file. If the method of deriving the lookup key is public, the file can act as its own index. If only the original application knows the method, the independent reader is missing a critical piece. Searching for a recognizable format name may help, but an unsuccessful search does not establish that records do not exist.</p>
+
+<h2>2. What would a lawyer do?</h2>
+<p>Consider a customer who needs to establish that a document existed before a dispute arose. If the verification service is unavailable, a lawyer might preserve the original file, receipt, certificate and evidence of the failed service, request the relevant transaction and verification information, and ask an independent expert to reconstruct the proof. What obligations or remedies exist would depend on the actual agreement, representations and applicable law. No conclusion about a particular company or existing legal requirement is made here.</p>
+<p>A matching hash and a verified ledger commitment can support evidence that particular bytes existed by the relevant point in the chain. That is not, by itself, proof of authorship, ownership, copyright, the truth of the document, or the exact moment it was created. An independent tool must make those distinctions visible.</p>
+
+<h2>3. A game that outlived its original infrastructure</h2>
+<p>Orthoverse offers a different, publicly documented illustration. In 2022, Keir Finlow-Bates and Richard Piacentini began with an Ethereum NFT contract and developed a voxel-based world. In his November 11, 2026 account, Finlow-Bates described how infrastructure, including the original game and world database, was lost after a period of decline. The Ethereum contract remained. He then described an AI-assisted reconstruction drawing on surviving JavaScript repositories and the Luanti engine, with a new beta world. This is his account of the project, not an independent audit of its contracts, assets, state history or current availability. <a href="https://kf106.medium.com/the-orthoverse-rebooted-c414294c9923">Read his account of the reboot.</a></p>
+<p>The distinction matters: the token contract surviving is valuable, and a reconstructed game is valuable, but neither establishes that the original world state can be reproduced exactly. What if more of the game, including the identifiers, state transitions, rules, resources and references needed for reconstruction, were recoverable independently? The application could evolve while the record survived. Some large or private materials may need separate storage; that storage and the means of finding and validating it must also be considered.</p>
+
+<h2>4. A vendor-neutral requirement</h2>
+<p class="principle"><strong>If a service represents a Web3 record as durable, it should demonstrate that an independent party can locate, interpret and verify it without relying on the original service.</strong></p>
+<p>That is a proposed standard, not a mandate to use Chisel or any other named product. A practical conformance test would require:</p>
+<ol>
+<li>A public format specification, including version, chain, canonical bytes, identifiers, address derivation, transaction ordering and any required signature or ancestry rules.</li>
+<li>A portable proof or receipt containing the information a customer needs, with original bytes retained by their authorized custodian where appropriate.</li>
+<li>Benign test vectors: an example input, expected lookup key, original commitment and expected successful verification, plus a mismatched or incomplete example.</li>
+<li>An independently written reader capable of retrieving and verifying relevant records from the ledger or documented alternate sources. It should distinguish pending, absent, incomplete, inconsistent and verified results.</li>
+<li>A recovery demonstration performed with the original application's endpoints unavailable. If the product's experience depends on additional assets, code, or state, document those dependencies and test the scope of the reconstruction.</li>
+</ol>
+<p>Chisel could be one open reference implementation. FileProxy could provide provider access and indexes while independent operators retain and serve records; a client should be able to change providers. Mogwai could use the same interpretation tools in a different experience. The goal is not a replacement monopoly.</p>
+
+<h2>5. A test rather than a promise</h2>
+<p>There is no guarantee of permanent availability simply because a transaction was mined. Networks, hosting providers, keys, indexing services, storage and formats can fail. Nor does independent verification require indiscriminate redistribution of unlawful or private material. A system can retain a verifiable commitment without exposing the underlying bytes, and lawful safety restrictions and privacy boundaries still matter.</p>
+<p>The useful question is therefore not whether something is advertised as Web3. It is whether another operator, years later, can demonstrate what survived and recover the evidence that is necessary for its intended use. Chisel is a way to investigate that question. The standard of recovery should be available to everybody.</p>
+<footer>
+<p>Proposal for discussion; not a finding of liability, a petition, a signed attestation, or an on-chain publication. No specific timestamp service is identified. Source checked 24 December 2026: <a href="https://kf106.medium.com/the-orthoverse-rebooted-c414294c9923">Keir Finlow-Bates, The Orthoverse: Rebooted (11 November 2026)</a>. Related Commons commentary: <a href="2026-12-05-the-right-to-be-rediscovered.html">The Right to Be Rediscovered</a>.</p>
+</footer>
+</article></main></body>
+</html>

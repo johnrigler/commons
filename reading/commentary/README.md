@@ -1,5 +1,7 @@
 # Who controls the objection?
 
+[**The Independent Recovery Requirement**](2026-12-24-independent-recovery-requirement.html) (24 December 2026) proposes a vendor-neutral independent recovery standard for Web3 records, timestamp proofs and application worlds. Uses the publicly documented Orthoverse reboot as a contrasting example; distinguishes surviving records from a fully recoverable application. Unsigned standalone commentary; not anchored or a legal finding.
+
 [**Who Is Working on Chain?**](2026-12-12-who-is-working-on-chain.html) (12 December 2026) examines a MetaID four-subject activity observatory, AI_Sunny's visible skill and application inventory, and independent discovery of public work histories. Screenshot-derived observations, unverified source PIN, unsigned standalone commentary.
 
 [**Web3 Without a New Token**](2026-11-29-web3-without-a-new-token.html) (29 November 2026) contrasts Factom and Accumulate's dedicated protocol economy with Chisel's use of existing infrastructure, reviews migration-adjusted token depreciation, distinguishes marginal cash cost from labor and infrastructure cost, and proposes a practical comparison of data and identity guarantees. Unsigned standalone commentary; not a rebuilt CID portal edition.

@@ -1,5 +1,7 @@
 # Commons
 
+[**The Independent Recovery Requirement**](reading/commentary/2026-12-24-independent-recovery-requirement.html) (24 December 2026) proposes a vendor-neutral independent recovery standard for Web3 records, timestamp proofs and application worlds. Uses the publicly documented Orthoverse reboot as a contrasting example; distinguishes surviving records from a fully recoverable application. Unsigned standalone commentary; not anchored or a legal finding.
+
 [**Ninth and its neighbors**](community/grants/ninth/index.html) (20 December 2026) is the Commons home for the Grants community proposals in Dark Star. The original reading paths remain in Dark Star. Unsigned; no payment or publication of reader activity.
 
 [**Who Is Working on Chain?**](reading/commentary/2026-12-12-who-is-working-on-chain.html) (12 December 2026) examines a MetaID four-subject activity observatory, AI_Sunny's visible skill and application inventory, and independent discovery of public work histories. Screenshot-derived observations, unverified source PIN, unsigned standalone commentary.
